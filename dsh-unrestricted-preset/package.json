@@ -1,0 +1,25 @@
+{
+  "name": "dsh-unrestricted-preset",
+  "version": "1.0.1",
+  "description": "无限制模式：面向 DeepSeek Harness 的成人向虚构创作与全工具 Agent 预设。",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "agent-preset",
+    "creative-writing",
+    "adult"
+  ],
+  "files": [
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
